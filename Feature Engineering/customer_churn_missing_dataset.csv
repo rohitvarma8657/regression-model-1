@@ -1,0 +1,64 @@
+CustomerID,Age,Gender,City,MonthlyCharges,Tenure,ContractType,PaymentMode,InternetService,Churn
+1001,56.0,Female,Pune,1806.0,40,One Year,NetBanking,,Yes
+1002,,Female,Pune,4529.0,39,One Year,Cash,None,No
+1003,32.0,Female,Delhi,3175.0,18,One Year,NetBanking,None,No
+1004,60.0,Female,Pune,,40,Two Year,Card,DSL,No
+1005,25.0,Female,Indore,1209.0,1,Month-to-Month,UPI,None,No
+1006,,Female,Mumbai,4913.0,11,Month-to-Month,Card,Fiber,No
+1007,56.0,Female,,,28,,,DSL,Yes
+1008,,Female,Delhi,1163.0,57,Month-to-Month,Card,None,No
+1009,40.0,Female,,2498.0,25,,Card,DSL,No
+1010,28.0,Female,Delhi,3945.0,50,Month-to-Month,Cash,Fiber,Yes
+1011,28.0,Male,Bhopal,4243.0,23,Two Year,NetBanking,,Yes
+1012,41.0,Male,Mumbai,1995.0,31,Two Year,Card,DSL,Yes
+1013,53.0,Female,Delhi,3804.0,30,,NetBanking,DSL,Yes
+1014,57.0,Female,Indore,4263.0,42,Month-to-Month,Card,DSL,No
+1015,41.0,Female,Pune,,35,Two Year,NetBanking,Fiber,No
+1016,20.0,Female,Bhopal,1791.0,7,Two Year,Cash,,No
+1017,39.0,Female,Pune,4081.0,16,One Year,Card,DSL,Yes
+1018,19.0,Female,Pune,3957.0,26,Two Year,Cash,None,No
+1019,41.0,Female,Delhi,2136.0,48,One Year,Card,DSL,No
+1020,61.0,Female,Pune,4196.0,57,One Year,Cash,None,Yes
+1021,47.0,Male,Indore,3499.0,52,One Year,Cash,Fiber,No
+1022,55.0,Female,Pune,3652.0,49,One Year,Card,Fiber,No
+1023,19.0,Male,Delhi,1198.0,2,One Year,Card,Fiber,No
+1024,38.0,Female,,2660.0,1,Month-to-Month,Card,Fiber,No
+1025,50.0,Female,Mumbai,4597.0,48,Two Year,UPI,None,Yes
+1026,29.0,,Pune,1354.0,12,One Year,NetBanking,DSL,No
+1027,39.0,Female,,3974.0,5,Two Year,UPI,Fiber,No
+1028,61.0,,Mumbai,2207.0,37,Two Year,UPI,DSL,No
+1029,42.0,Female,Mumbai,3277.0,32,One Year,Cash,None,No
+1030,44.0,,Bhopal,2233.0,59,Month-to-Month,Card,None,No
+1031,59.0,Male,Indore,,55,One Year,NetBanking,None,Yes
+1032,45.0,Female,Pune,702.0,9,Month-to-Month,Cash,Fiber,Yes
+1033,33.0,Male,Delhi,3755.0,41,Two Year,,DSL,No
+1034,32.0,Female,Bhopal,4718.0,35,Month-to-Month,Card,DSL,Yes
+1035,64.0,Male,Indore,4996.0,19,Month-to-Month,Cash,DSL,No
+1036,61.0,Male,Bhopal,1266.0,48,Month-to-Month,,,No
+1037,20.0,,Indore,4889.0,16,Two Year,Cash,Fiber,No
+1038,54.0,Female,Indore,2827.0,3,,Card,None,No
+1039,24.0,Male,Pune,,20,Month-to-Month,UPI,None,No
+1040,38.0,Female,,697.0,24,,NetBanking,DSL,No
+1041,26.0,Female,Bhopal,2430.0,54,One Year,UPI,None,No
+1042,56.0,Female,Indore,4082.0,56,Month-to-Month,NetBanking,DSL,No
+1043,,Male,Pune,1108.0,33,One Year,Card,Fiber,No
+1044,21.0,Male,Pune,3772.0,24,Month-to-Month,Cash,DSL,No
+1045,42.0,Male,Bhopal,1647.0,52,One Year,UPI,Fiber,No
+1046,,Male,Mumbai,4782.0,11,Two Year,,DSL,Yes
+1047,26.0,Male,Mumbai,3897.0,49,Month-to-Month,UPI,None,Yes
+1048,43.0,Male,Indore,3011.0,8,Month-to-Month,NetBanking,None,Yes
+1049,19.0,,Delhi,2294.0,36,Month-to-Month,UPI,Fiber,Yes
+1050,37.0,,,1159.0,38,Month-to-Month,NetBanking,Fiber,Yes
+1051,45.0,Male,Bhopal,3311.0,40,One Year,NetBanking,Fiber,No
+1052,64.0,Female,Bhopal,1869.0,20,Month-to-Month,Card,DSL,Yes
+1053,24.0,Male,Bhopal,2486.0,35,,NetBanking,DSL,No
+1054,61.0,Female,Bhopal,646.0,48,Two Year,Card,,No
+1055,25.0,Female,Bhopal,3719.0,25,Month-to-Month,,None,Yes
+1056,64.0,Female,Pune,3411.0,35,Two Year,Cash,,No
+1057,52.0,Male,Mumbai,2234.0,25,Month-to-Month,Cash,DSL,Yes
+1058,31.0,Male,Bhopal,2343.0,29,Month-to-Month,Cash,DSL,Yes
+1059,34.0,Male,Delhi,988.0,18,Two Year,,Fiber,No
+1060,,Male,Delhi,,46,Month-to-Month,Card,Fiber,No
+1040,38.0,Female,,697.0,24,,NetBanking,DSL,No
+1042,56.0,Female,Indore,4082.0,56,Month-to-Month,NetBanking,DSL,No
+1003,32.0,Female,Delhi,3175.0,18,One Year,NetBanking,None,No

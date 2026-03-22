@@ -1,0 +1,129 @@
+CustomerID,Name,Gender,City,SignupDate,LastPurchaseDate,Age,MonthlyIncome,MonthlySpending,TenureMonths,EducationLevel,ContractType,PaymentMode,InternetService,SupportTickets,CustomerRating,Churn
+2105,Priya,Male,Pune,2023-02-01,2023-12-11,53.0,65471.0,4078.0,44,10th,Two Year,NetBanking,None,1,High,No
+2096,Vikash,Male,Indore,2023-05-26,2023-09-09,55.0,51944.0,49683.0,43,10th,,NetBanking,Fiber,10,Medium,Yes
+2042,Priya,Male,Pune,2023-12-31,2023-09-12,28.0,63950.0,5294.0,58,10th,Two Year,Cash,None,13,Medium,No
+2025,Vikash,Male,Pune,2023-09-12,2024-03-14,63.0,100462.0,57046.0,36,Graduate,One Year,NetBanking,DSL,8,Medium,No
+2116,Priya,Male,Indore,2023-11-29,2024-03-09,31.0,81386.0,50258.0,34,12th,,Cash,DSL,5,Low,Yes
+2060,Vikash,Female,Bhopal,2024-05-27,2023-08-29,42.0,86018.0,33272.0,37,12th,Two Year,UPI,Fiber,14,Low,No
+2054,Vikash,Male,Indore,2024-05-31,2024-06-16,57.0,81605.0,,8,Postgraduate,One Year,,Fiber,5,,No
+2064,Priya,Male,Indore,2024-01-04,2023-07-01,61.0,41540.0,10458.0,29,Graduate,Month-to-Month,,None,4,High,No
+2046,Amit,Male,Delhi,2023-12-10,2023-07-18,21.0,94223.0,11829.0,27,Postgraduate,Month-to-Month,NetBanking,None,1,,No
+2040,Arjun,Female,,2023-01-15,2024-02-13,41.0,104560.0,,54,10th,Two Year,UPI,None,11,Medium,No
+2003,Arjun,Male,Delhi,2024-08-16,2024-06-11,43.0,,147235.0,42,Postgraduate,One Year,UPI,DSL,14,Medium,No
+2048,Amit,Female,Mumbai,2023-09-25,2024-06-20,34.0,,38916.0,26,Postgraduate,Two Year,Cash,Fiber,13,Medium,No
+2042,Priya,Male,Pune,2023-12-31,2023-09-12,28.0,63950.0,5294.0,58,10th,Two Year,Cash,None,13,Medium,No
+2053,Vikash,Female,Delhi,2023-07-15,2024-04-03,20.0,57508.0,37497.0,42,10th,One Year,Card,None,6,High,Yes
+2039,Vikash,Female,Mumbai,2023-03-28,2024-05-19,40.0,43000.0,20259.0,66,Postgraduate,One Year,Card,DSL,10,High,No
+2002,Rohit,Male,Mumbai,2024-03-19,2023-09-16,45.0,52737.0,57680.0,32,12th,Two Year,Card,,4,Medium,No
+2085,Simran,Male,Delhi,2023-03-29,,,105354.0,30765.0,14,10th,Month-to-Month,UPI,None,14,High,Yes
+2057,Priya,Male,Mumbai,2023-09-16,2023-12-24,47.0,28787.0,27079.0,59,10th,One Year,NetBanking,DSL,10,Low,Yes
+2011,Arjun,Male,Indore,2023-12-04,2024-01-13,62.0,91041.0,10721.0,32,Graduate,One Year,Cash,None,7,Medium,No
+2059,Neha,Female,,2024-05-31,2023-09-25,31.0,90023.0,44534.0,26,Postgraduate,One Year,NetBanking,None,6,,No
+2084,Simran,Male,,2023-08-03,,28.0,31194.0,18427.0,14,10th,One Year,Card,Fiber,5,High,Yes
+2100,Vikash,Female,Pune,2023-09-03,2023-09-25,50.0,57433.0,49567.0,17,Postgraduate,Two Year,NetBanking,Fiber,2,Low,No
+2044,Amit,Male,Pune,2023-11-10,2024-03-19,29.0,46760.0,19288.0,64,Graduate,Month-to-Month,Card,Fiber,11,Medium,No
+2071,Priya,Male,Bhopal,2023-03-26,2023-08-28,45.0,29000.0,2097.0,30,12th,Month-to-Month,NetBanking,DSL,4,High,No
+2027,Amit,,,2023-03-21,2023-08-17,,85512.0,26367.0,27,Postgraduate,Two Year,Cash,,3,Low,No
+2049,Amit,Female,Bhopal,2024-06-22,2023-08-24,24.0,107946.0,6113.0,3,Graduate,Month-to-Month,UPI,,5,Medium,No
+2020,Priya,Male,Indore,2023-03-26,2024-02-18,23.0,,4429.0,50,Postgraduate,Two Year,Cash,None,10,Low,No
+2015,Arjun,Male,Pune,2023-06-28,2023-07-09,64.0,61201.0,57209.0,63,12th,One Year,UPI,None,7,Low,No
+2092,Neha,Female,Pune,2023-12-26,2024-05-30,42.0,33733.0,,63,10th,Two Year,Cash,None,3,Medium,Yes
+2036,Rohit,Male,,2023-05-12,2024-06-14,40.0,417252.0,30200.0,50,Postgraduate,One Year,Card,None,6,High,Yes
+2021,Simran,Male,Delhi,2023-11-10,2024-02-14,40.0,110910.0,12261.0,62,Graduate,One Year,Cash,Fiber,11,,Yes
+2110,Simran,Female,Pune,2023-11-17,2024-06-22,26.0,33008.0,56925.0,20,12th,Month-to-Month,UPI,Fiber,0,High,No
+2118,Vikash,Male,Mumbai,2023-03-31,,39.0,107801.0,2880.0,63,12th,Month-to-Month,UPI,DSL,9,Low,Yes
+2004,Priya,,Indore,2023-04-14,2023-11-13,20.0,430308.0,71435.0,58,10th,,Cash,DSL,8,Low,No
+2080,Neha,Female,Pune,2023-06-06,2023-08-29,23.0,41833.0,8786.0,48,Graduate,Two Year,Card,Fiber,11,Medium,No
+2115,Simran,Female,Pune,2023-05-14,2024-03-13,61.0,51147.0,51078.0,53,12th,Two Year,NetBanking,Fiber,5,Low,No
+2117,Neha,Male,,2023-08-02,2024-03-29,,92936.0,49301.0,11,,One Year,Cash,None,5,,Yes
+2038,Arjun,Female,Pune,2024-01-06,2024-03-28,48.0,115915.0,44200.0,56,12th,,Cash,Fiber,7,Medium,Yes
+2076,Arjun,Male,Delhi,2023-01-01,2024-05-29,39.0,117835.0,9833.0,50,10th,Month-to-Month,Cash,DSL,2,Medium,No
+2120,Neha,Female,Mumbai,2023-01-22,,18.0,50658.0,3760.0,20,Postgraduate,One Year,,DSL,14,Low,No
+2067,Priya,Female,,2023-08-23,2024-05-09,33.0,115160.0,48552.0,46,10th,One Year,,Fiber,2,,No
+2056,Rohit,Female,Mumbai,2023-08-23,2024-03-18,20.0,47942.0,55610.0,62,Graduate,Month-to-Month,UPI,Fiber,8,Low,No
+2099,Arjun,Female,Bhopal,2023-02-26,2023-09-05,,230932.0,299810.0,64,Postgraduate,One Year,UPI,DSL,1,Low,No
+2033,Amit,Female,Mumbai,2023-12-21,2023-06-24,55.0,107182.0,9155.0,4,10th,Two Year,NetBanking,None,0,Medium,Yes
+2068,Priya,Female,Indore,2023-05-31,2024-05-24,22.0,25840.0,23933.0,22,Postgraduate,,NetBanking,Fiber,0,High,No
+2106,Amit,Female,Indore,2023-11-01,2024-05-18,33.0,46627.0,6386.0,32,12th,Month-to-Month,Card,None,0,High,No
+2103,Vikash,Male,Bhopal,2023-08-29,2024-04-27,38.0,33047.0,5730.0,41,12th,Two Year,Cash,Fiber,1,Medium,Yes
+2081,Rohit,Female,Mumbai,2024-03-01,2024-01-08,18.0,101712.0,40545.0,9,,Month-to-Month,NetBanking,,1,Medium,No
+2043,Priya,Female,Indore,2023-10-21,2024-04-10,26.0,69154.0,35978.0,37,10th,Month-to-Month,Cash,DSL,8,Low,No
+2022,Arjun,Male,Pune,2024-01-19,2023-06-15,,41463.0,23431.0,54,Graduate,Two Year,Card,DSL,2,High,No
+2007,Rohit,Male,,2023-09-26,,38.0,93731.0,27127.0,49,Postgraduate,One Year,Card,,3,Medium,Yes
+2086,Neha,Female,Bhopal,2024-04-21,2023-07-29,41.0,,39368.0,25,,One Year,UPI,Fiber,5,High,Yes
+2061,Amit,Female,Pune,2024-06-16,2023-09-26,18.0,92050.0,6265.0,69,12th,Two Year,Cash,DSL,1,Low,No
+2093,Priya,Female,Indore,2023-11-07,2023-09-29,20.0,117188.0,14248.0,5,12th,One Year,UPI,Fiber,10,Low,Yes
+2077,Rohit,Female,Pune,2023-08-15,2023-06-18,43.0,15753.0,36732.0,21,10th,Month-to-Month,Card,None,7,Low,No
+2112,Arjun,Female,Delhi,2023-01-08,2024-06-23,38.0,71276.0,13807.0,44,Postgraduate,Month-to-Month,NetBanking,None,9,Low,Yes
+2035,Amit,Male,Indore,2023-12-02,,,63878.0,3298.0,4,Postgraduate,One Year,NetBanking,DSL,7,Low,No
+2098,Arjun,Male,Indore,2024-08-06,2023-10-20,59.0,52543.0,53878.0,37,10th,One Year,Cash,DSL,4,Medium,No
+2088,Priya,Female,Indore,2024-01-12,2024-02-04,20.0,113633.0,37646.0,7,12th,Month-to-Month,NetBanking,DSL,6,,No
+2051,Neha,Female,Mumbai,2023-10-18,2024-05-09,31.0,71018.0,34071.0,64,12th,Month-to-Month,NetBanking,Fiber,2,Medium,Yes
+2062,Neha,Male,Mumbai,2024-04-22,2023-12-07,39.0,86644.0,40229.0,70,12th,One Year,UPI,DSL,3,Low,Yes
+2025,Vikash,Male,Pune,2023-09-12,2024-03-14,63.0,100462.0,57046.0,36,Graduate,One Year,NetBanking,DSL,8,Medium,No
+2069,Rohit,Female,Pune,2023-04-25,2024-02-05,39.0,39096.0,43845.0,3,Postgraduate,One Year,Cash,Fiber,2,Low,No
+2005,Priya,Male,Delhi,2024-08-07,2024-03-08,39.0,59827.0,5255.0,11,Graduate,,Cash,DSL,12,Medium,No
+2006,Vikash,Female,Delhi,2023-06-02,2024-06-17,62.0,92855.0,15769.0,34,Postgraduate,Two Year,UPI,Fiber,3,Low,No
+2045,Priya,Male,Delhi,2024-05-09,2023-07-13,57.0,52344.0,15001.0,61,Postgraduate,Month-to-Month,Card,None,0,High,No
+2104,Priya,Female,Mumbai,2023-10-20,2024-01-22,23.0,47333.0,45721.0,3,12th,Month-to-Month,UPI,None,6,High,No
+2082,Simran,,Bhopal,2023-06-23,2024-04-27,63.0,19737.0,38923.0,23,10th,Two Year,UPI,,12,Medium,No
+2008,Arjun,,Delhi,2023-08-15,2023-10-29,28.0,100023.0,26261.0,45,Graduate,Month-to-Month,Cash,,9,Medium,No
+2047,Rohit,Female,Indore,2024-08-04,2024-05-08,25.0,46347.0,2270.0,4,12th,One Year,Card,Fiber,13,High,No
+2018,Vikash,Female,Pune,2023-05-17,2023-06-01,26.0,77545.0,,43,Graduate,Month-to-Month,Cash,,13,High,Yes
+2102,Neha,,Bhopal,2023-03-09,2023-11-30,59.0,,38002.0,9,Graduate,Month-to-Month,NetBanking,Fiber,4,High,Yes
+2072,Vikash,Female,Indore,2023-03-21,2024-05-08,62.0,34877.0,46753.0,5,12th,Month-to-Month,UPI,DSL,11,Medium,No
+2083,Priya,Female,Delhi,2024-03-20,2023-09-10,,17542.0,20394.0,39,10th,Two Year,Card,DSL,2,Low,Yes
+2056,Rohit,Female,Mumbai,2023-08-23,2024-03-18,20.0,47942.0,55610.0,62,Graduate,Month-to-Month,UPI,Fiber,8,Low,No
+2060,Vikash,Female,Bhopal,2024-05-27,2023-08-29,42.0,86018.0,33272.0,37,12th,Two Year,UPI,Fiber,14,Low,No
+2075,Priya,Female,Indore,2024-01-30,2024-04-02,,114867.0,33905.0,46,12th,,,None,9,Medium,Yes
+2107,Vikash,Male,Mumbai,2024-07-06,2024-01-18,58.0,112121.0,28822.0,70,10th,Month-to-Month,UPI,None,3,Low,Yes
+2108,Priya,Male,Pune,2023-07-07,2024-06-25,22.0,103869.0,22305.0,71,10th,Month-to-Month,Card,Fiber,1,High,Yes
+2024,Vikash,Male,Indore,2023-06-10,2024-04-18,19.0,,18585.0,70,Postgraduate,Two Year,NetBanking,None,10,Medium,No
+2023,Priya,Male,Indore,2024-04-03,2023-11-22,36.0,38694.0,,35,Postgraduate,One Year,NetBanking,Fiber,11,Low,No
+2097,Priya,Female,Pune,2023-05-25,2023-07-15,25.0,82252.0,19433.0,68,Graduate,One Year,Card,,8,High,No
+2019,Amit,,Bhopal,2024-07-28,2023-08-22,31.0,92423.0,,68,Postgraduate,One Year,UPI,DSL,8,Low,Yes
+2028,Amit,Male,Delhi,2024-03-05,,22.0,26013.0,12872.0,46,,Month-to-Month,Card,None,4,Low,No
+2111,Simran,Female,Bhopal,2023-01-29,2023-07-26,19.0,40498.0,51030.0,25,12th,One Year,Cash,DSL,8,Low,No
+2058,Amit,Male,Pune,2023-03-14,,55.0,15466.0,3135.0,32,Graduate,Month-to-Month,Card,DSL,13,High,Yes
+2032,Neha,Male,Bhopal,2024-02-29,2024-05-06,18.0,92698.0,39046.0,69,Graduate,One Year,Card,DSL,6,Low,Yes
+2066,Priya,Female,Delhi,2024-01-04,2023-08-16,47.0,,134840.0,16,Postgraduate,Two Year,Card,Fiber,14,Low,No
+2013,Simran,Female,Pune,2024-05-11,2024-04-29,63.0,78478.0,44670.0,37,Graduate,Month-to-Month,Card,None,1,,Yes
+2091,Vikash,Female,Delhi,2023-04-04,2023-06-01,30.0,99804.0,35518.0,39,12th,Two Year,UPI,DSL,10,Low,No
+2031,Priya,Male,Indore,2023-10-20,2024-03-01,,111380.0,22819.0,41,10th,Month-to-Month,Card,Fiber,10,Medium,No
+2087,Priya,Female,Delhi,2023-09-01,2023-06-04,57.0,67254.0,,15,Postgraduate,Two Year,,DSL,14,,Yes
+2095,Rohit,Male,Mumbai,2023-04-01,2024-02-01,46.0,82486.0,31463.0,57,Postgraduate,One Year,Cash,None,10,Low,No
+2026,Neha,Male,Bhopal,2023-01-29,2024-06-27,50.0,73768.0,56680.0,69,Graduate,Month-to-Month,Cash,None,4,High,Yes
+2014,Amit,Male,Bhopal,2024-07-09,2023-11-11,35.0,96401.0,31600.0,53,Graduate,Two Year,Cash,DSL,7,High,No
+2070,Priya,,Mumbai,2023-06-12,2024-02-04,64.0,93375.0,22662.0,22,,Month-to-Month,Card,Fiber,9,Medium,Yes
+2078,Neha,Male,,2023-04-30,2023-07-23,63.0,50586.0,5751.0,21,Graduate,Two Year,Cash,None,9,Medium,Yes
+2119,Vikash,Female,Delhi,2024-01-14,2023-07-12,29.0,18500.0,28692.0,59,,Two Year,Card,DSL,6,Low,No
+2052,Vikash,Male,Bhopal,2024-08-15,2023-11-22,34.0,69713.0,1148.0,26,12th,Month-to-Month,Cash,None,7,High,No
+2050,Arjun,Female,Indore,2024-05-16,2023-12-18,25.0,101956.0,,34,10th,Month-to-Month,Cash,Fiber,11,Low,No
+2079,Rohit,Female,Pune,2023-04-29,2023-06-05,,,38358.0,67,10th,One Year,Cash,Fiber,0,Medium,No
+2109,Amit,Female,Indore,2023-09-13,2024-03-31,45.0,56270.0,54146.0,40,,One Year,Cash,Fiber,4,High,No
+2073,Priya,Male,Pune,2024-02-09,2023-11-03,28.0,38591.0,10773.0,22,Graduate,Month-to-Month,UPI,None,13,Low,No
+2034,Simran,Female,,2023-03-01,2023-12-01,20.0,31772.0,42443.0,64,Graduate,,UPI,DSL,5,High,Yes
+2063,Vikash,Female,Pune,2024-06-27,2024-03-08,53.0,57387.0,40239.0,56,Postgraduate,One Year,Cash,None,5,High,No
+2089,Simran,Male,Delhi,2023-01-12,2024-01-18,37.0,98159.0,55303.0,29,12th,Two Year,NetBanking,DSL,10,High,No
+2055,Simran,Female,Bhopal,2023-05-16,2023-06-28,22.0,113581.0,22462.0,25,12th,One Year,NetBanking,DSL,9,Low,No
+2012,Simran,Female,Bhopal,2023-05-10,2023-06-11,36.0,,55868.0,9,12th,Month-to-Month,,,11,High,Yes
+2029,Neha,Female,Indore,2023-11-26,2023-11-02,47.0,112137.0,6127.0,18,,One Year,Card,DSL,8,,No
+2017,Amit,,Delhi,2023-04-22,2023-09-21,52.0,60759.0,6575.0,6,Postgraduate,Month-to-Month,Cash,Fiber,14,Medium,No
+2037,Arjun,Female,Pune,2023-06-15,2023-12-25,27.0,29183.0,13692.0,7,Postgraduate,,NetBanking,None,13,Medium,No
+2041,Rohit,Male,Delhi,2023-06-28,2024-03-07,61.0,82249.0,21226.0,69,12th,One Year,NetBanking,Fiber,14,Low,Yes
+2107,Vikash,Male,Mumbai,2024-07-06,2024-01-18,58.0,112121.0,28822.0,70,10th,Month-to-Month,UPI,None,3,Low,Yes
+2001,Vikash,,Bhopal,2024-06-29,2023-09-11,44.0,60066.0,42520.0,57,12th,,Cash,None,9,High,No
+2074,Rohit,Female,Bhopal,2024-02-06,2024-06-21,45.0,,42840.0,61,12th,Month-to-Month,UPI,DSL,0,High,Yes
+2009,Amit,Female,Mumbai,2023-07-15,,51.0,36476.0,20193.0,50,12th,Two Year,Card,DSL,10,Medium,Yes
+2075,Priya,Female,Indore,2024-01-30,2024-04-02,,114867.0,33905.0,46,12th,,,None,9,Medium,Yes
+2030,Amit,Male,Mumbai,2023-02-11,,30.0,116799.0,26856.0,52,,Month-to-Month,NetBanking,Fiber,7,Medium,No
+2113,Priya,Female,Mumbai,2024-07-09,2024-01-06,20.0,49720.0,17703.0,61,12th,Month-to-Month,,Fiber,4,Medium,Yes
+2094,Rohit,Female,Mumbai,2024-01-28,2023-08-19,25.0,79100.0,,48,12th,One Year,Card,DSL,1,Medium,No
+2090,Amit,,Pune,2024-02-11,2023-08-02,40.0,66952.0,8691.0,51,,Month-to-Month,,None,11,High,No
+2029,Neha,Female,Indore,2023-11-26,2023-11-02,47.0,112137.0,6127.0,18,,One Year,Card,DSL,8,,No
+2114,Neha,Female,Mumbai,2023-12-13,2023-09-13,64.0,49214.0,40133.0,49,10th,One Year,Cash,DSL,4,High,Yes
+2065,Rohit,Male,Bhopal,2024-07-15,2023-09-15,44.0,34947.0,11275.0,37,Graduate,One Year,Cash,Fiber,11,High,No
+2016,Vikash,Female,Mumbai,2023-07-14,2024-05-25,35.0,97402.0,11783.0,17,12th,Month-to-Month,,Fiber,11,Low,No
+2101,Vikash,Male,Delhi,2023-06-24,2023-07-26,43.0,114119.0,,67,10th,Two Year,NetBanking,DSL,14,Medium,No
+2003,Arjun,Male,Delhi,2024-08-16,2024-06-11,43.0,,147235.0,42,Postgraduate,One Year,UPI,DSL,14,Medium,No
+2010,Rohit,Female,Pune,2023-05-05,2024-04-15,55.0,75193.0,55150.0,30,Graduate,Two Year,UPI,DSL,7,Low,Yes
